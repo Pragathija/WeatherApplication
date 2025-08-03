@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UFT-8">
+    <title>🌩️Weather System</title>
+    <link rel="stylesheet" href="weather.css">
+</head>
+
+<body>
+
+    <div class="topper">
+        <h1 class="nav-head">🌦️See the Weather, how it's today...</h1>
+        <div class="navbutton">
+            <button class="nav-button" onclick="gohome()">Home</button>
+            <button class="nav-button" onclick="goweather()">Weather</button>
+        </div>
+    </div>
+
+    <div id="HomePage" style="display: block;">
+
+
+        <img class="w-analysis" src="weather-analysis.jpg">
+
+        <div class="b-main">
+            <p class="b-maind">⛅</p>
+            <h2 class="b-mainh2">⛅Tirunelveli</h2>
+            <h2 class="b-mainh21">It's nearly cloudy today</h2>
+
+        </div>
+
+        <img class="view-more-img" src="view-more-img1.jpg">
+
+        <div class="view-more">
+            <div class="st1-3">
+                <div class="st1-3img">
+                    <p class="st1-3img1" onclick="alert('Feels like temperature is 32°C.')">🌡️</p>
+                    <p class="st1-3img2" onclick="alert('Humidity level is 78%.')">💧</p>
+                    <p class="st1-3img3" onclick="alert('UV Index is 5 (Moderate).')">🔆</p>
+                </div>
+                <div class="st1-3name">
+                    <p>Feels</p>
+                    <p>Humidity</p>
+                    <p>UV</p>
+                </div>
+            </div>
+            <div class="nd2-3">
+                <div class="nd2-3img">
+                    <p class="nd2-3img1"  onclick="alert('Visibility is around 8 km.')">👁️</p>
+                    <p class="nd2-3img1"  onclick="alert('Wind speed is 14 km/h.')">🌬️</p>
+                    <p class="nd2-3img1"  onclick="alert('Air Quality Index: Good (45).')">🌡️</p>
+                </div>
+                <div class="nd2-3name">
+                    <p>Visibility</p>
+                    <p>Wind</p>
+                    <p>Air</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+    <div id="WeatherPage" style="display: none;">
+
+        <div class="w-emoji">
+            <p class="e1">⛅</p>
+            <p class="e2">🌦️</p>
+            <p class="e3">🌩️</p>
+            <p class="e4">☀️</p>
+            <p class="e5">❄️</p>
+            <p class="e6">🌧️</p>
+            <p class="e7">🌞</p>
+        </div>
+
+        <div class="week">
+            <p class="w1">Sun</p>
+            <p class="w2">Mon</p>
+            <p class="w3">Tue</p>
+            <p class="w4">Wed</p>
+            <p class="w5">Thur</p>
+            <p class="w6">Fri</p>
+            <p class="w7">Sat</p>
+        </div>
+
+        <div class="temp">
+            <p class="t1">17°C</p>
+            <p class="t2">34°C</p>
+            <p class="t3">21°C</p>
+            <p class="t4">33°C</p>
+            <p class="t5">7°C</p>
+            <p class="t6">16°C</p>
+            <p class="t7">22°C</p>
+        </div>
+
+        <div class="btn-group">
+            <button onclick="showPrev()">&#60; Prev</button>
+            <button onclick="showCurrent()">Current Week</button>
+            <button onclick="showNext()">Next &#62;</button>
+        </div>
+
+        <script src="Weather.js"></script>
+
+    </div>
+
+
+    <script src="Weather.js"></script>
+
+
+</body>
+
+</html>
